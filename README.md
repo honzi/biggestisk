@@ -181,42 +181,42 @@ Rank | Destroyed                                      | ISK Value              |
  172 | Incursus                                       | `   45,917,581,370.55` | https://zkillboard.com/kill/1687756/
  173 | Rattlesnake                                    | `   45,878,655,374.24` | https://zkillboard.com/kill/134411625/
  174 | Nightmare                                      | `   44,480,642,014.01` | https://zkillboard.com/kill/114871366/
- 175 | Thrasher                                       | `   44,085,513,214.60` | https://zkillboard.com/kill/13891659/
- 176 | Sunesis                                        | `   43,334,557,038.09` | https://zkillboard.com/kill/105361965/
- 177 | Eris                                           | `   42,583,534,676.93` | https://zkillboard.com/kill/7849186/
- 178 | Bowhead                                        | `   41,634,694,650.28` | https://zkillboard.com/kill/59135248/
- 179 | Fortizar                                       | `   40,862,491,539.47` | https://zkillboard.com/kill/59249664/
- 180 | Abaddon                                        | `   40,796,623,103.65` | https://zkillboard.com/kill/32463577/
- 181 | Exequror                                       | `   40,742,251,528.67` | https://zkillboard.com/kill/18897556/
- 182 | Thorax                                         | `   39,867,937,265.47` | https://zkillboard.com/kill/18571273/
- 183 | Legion                                         | `   39,377,369,977.03` | https://zkillboard.com/kill/93113212/
- 184 | Ishtar                                         | `   39,276,140,900.03` | https://zkillboard.com/kill/113914958/
- 185 | Golem                                          | `   38,922,585,541.21` | https://zkillboard.com/kill/67403634/
- 186 | Imicus                                         | `   37,460,127,638.76` | https://zkillboard.com/kill/109613245/
- 187 | Astero                                         | `   36,874,578,940.50` | https://zkillboard.com/kill/109101633/
- 188 | Hound                                          | `   38,836,969,616.31` | https://zkillboard.com/kill/15797420/
- 189 | Kryos                                          | `   38,546,337,141.24` | https://zkillboard.com/kill/15902412/
- 190 | Naglfar                                        | `   37,771,188,414.65` | https://zkillboard.com/kill/117478554/
- 191 | Hecate                                         | `   36,896,537,381.03` | https://zkillboard.com/kill/103740195/
- 192 | Vigil                                          | `   36,451,224,807.05` | https://zkillboard.com/kill/14086532/
- 193 | Hoarder                                        | `   36,291,763,451.01` | https://zkillboard.com/kill/14038048/
- 194 | Cormorant                                      | `   36,290,501,213.13` | https://zkillboard.com/kill/105822682/
- 195 | Kronos                                         | `   36,097,990,908.13` | https://zkillboard.com/kill/42225642/
- 196 | Svipul                                         | `   34,295,908,810.48` | https://zkillboard.com/kill/54887995/
- 197 | Apostle                                        | `   33,601,637,176.94` | https://zkillboard.com/kill/111760292/
- 198 | Arazu                                          | `   33,062,084,772.35` | https://zkillboard.com/kill/9593887/
- 199 | Tholos                                         | `   32,654,529,131.00` | https://zkillboard.com/kill/137784553/
- 200 | Sabre                                          | `   32,520,237,623.34` | https://zkillboard.com/kill/94241711/
- 201 | Punisher                                       | `   32,286,386,397.80` | https://zkillboard.com/kill/79621122/
- 202 | Metenox Moon Drill                             | `   32,085,184,022.81` | https://zkillboard.com/kill/130674021/
- 203 | Pacifier                                       | `   32,054,214,164.94` | https://zkillboard.com/kill/96846641/
- 204 | Praxis                                         | `   31,823,757,335.12` | https://zkillboard.com/kill/90745313/
- 205 | Karura                                         | `   31,579,886,786.47` | https://zkillboard.com/kill/126026825/
- 206 | Phoenix Navy Issue                             | `   31,491,605,036.41` | https://zkillboard.com/kill/115990267/
- 207 | Federation Navy Comet                          | `   31,414,609,305.32` | https://zkillboard.com/kill/20724383/
- 208 | Griffin                                        | `   31,270,907,663.01` | https://zkillboard.com/kill/79625150/
- 209 | Thanatos                                       | `   31,128,904,596.12` | https://zkillboard.com/kill/115895730/
- 210 | Lif                                            | `   30,596,497,950.79` | https://zkillboard.com/kill/114212034/
+ 175 | Lif                                            | `   44,397,498,521.72` | https://zkillboard.com/kill/140059301/
+ 176 | Thrasher                                       | `   44,085,513,214.60` | https://zkillboard.com/kill/13891659/
+ 177 | Sunesis                                        | `   43,334,557,038.09` | https://zkillboard.com/kill/105361965/
+ 178 | Eris                                           | `   42,583,534,676.93` | https://zkillboard.com/kill/7849186/
+ 179 | Bowhead                                        | `   41,634,694,650.28` | https://zkillboard.com/kill/59135248/
+ 180 | Fortizar                                       | `   40,862,491,539.47` | https://zkillboard.com/kill/59249664/
+ 181 | Abaddon                                        | `   40,796,623,103.65` | https://zkillboard.com/kill/32463577/
+ 182 | Exequror                                       | `   40,742,251,528.67` | https://zkillboard.com/kill/18897556/
+ 183 | Thorax                                         | `   39,867,937,265.47` | https://zkillboard.com/kill/18571273/
+ 184 | Legion                                         | `   39,377,369,977.03` | https://zkillboard.com/kill/93113212/
+ 185 | Ishtar                                         | `   39,276,140,900.03` | https://zkillboard.com/kill/113914958/
+ 186 | Golem                                          | `   38,922,585,541.21` | https://zkillboard.com/kill/67403634/
+ 187 | Imicus                                         | `   37,460,127,638.76` | https://zkillboard.com/kill/109613245/
+ 188 | Astero                                         | `   36,874,578,940.50` | https://zkillboard.com/kill/109101633/
+ 189 | Hound                                          | `   38,836,969,616.31` | https://zkillboard.com/kill/15797420/
+ 190 | Kryos                                          | `   38,546,337,141.24` | https://zkillboard.com/kill/15902412/
+ 191 | Naglfar                                        | `   37,771,188,414.65` | https://zkillboard.com/kill/117478554/
+ 192 | Hecate                                         | `   36,896,537,381.03` | https://zkillboard.com/kill/103740195/
+ 193 | Vigil                                          | `   36,451,224,807.05` | https://zkillboard.com/kill/14086532/
+ 194 | Hoarder                                        | `   36,291,763,451.01` | https://zkillboard.com/kill/14038048/
+ 195 | Cormorant                                      | `   36,290,501,213.13` | https://zkillboard.com/kill/105822682/
+ 196 | Kronos                                         | `   36,097,990,908.13` | https://zkillboard.com/kill/42225642/
+ 197 | Svipul                                         | `   34,295,908,810.48` | https://zkillboard.com/kill/54887995/
+ 198 | Apostle                                        | `   33,601,637,176.94` | https://zkillboard.com/kill/111760292/
+ 199 | Arazu                                          | `   33,062,084,772.35` | https://zkillboard.com/kill/9593887/
+ 200 | Tholos                                         | `   32,654,529,131.00` | https://zkillboard.com/kill/137784553/
+ 201 | Sabre                                          | `   32,520,237,623.34` | https://zkillboard.com/kill/94241711/
+ 202 | Punisher                                       | `   32,286,386,397.80` | https://zkillboard.com/kill/79621122/
+ 203 | Metenox Moon Drill                             | `   32,085,184,022.81` | https://zkillboard.com/kill/130674021/
+ 204 | Pacifier                                       | `   32,054,214,164.94` | https://zkillboard.com/kill/96846641/
+ 205 | Praxis                                         | `   31,823,757,335.12` | https://zkillboard.com/kill/90745313/
+ 206 | Karura                                         | `   31,579,886,786.47` | https://zkillboard.com/kill/126026825/
+ 207 | Phoenix Navy Issue                             | `   31,491,605,036.41` | https://zkillboard.com/kill/115990267/
+ 208 | Federation Navy Comet                          | `   31,414,609,305.32` | https://zkillboard.com/kill/20724383/
+ 209 | Griffin                                        | `   31,270,907,663.01` | https://zkillboard.com/kill/79625150/
+ 210 | Thanatos                                       | `   31,128,904,596.12` | https://zkillboard.com/kill/115895730/
  211 | Typhoon Fleet Issue                            | `   30,430,073,532.13` | https://zkillboard.com/kill/55798335/
  212 | Echelon                                        | `   29,299,661,467.41` | https://zkillboard.com/kill/105720403/
  213 | Raven Navy Issue                               | `   29,219,136,218.19` | https://zkillboard.com/kill/67360198/
