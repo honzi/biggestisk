@@ -143,8 +143,8 @@ Rank | Destroyed                                      | ISK Value              |
  134 | Magnate                                        | `   85,206,204,241.66` | https://zkillboard.com/kill/123092725/
  135 | Torrent                                        | `   85,095,440,517.20` | https://zkillboard.com/kill/128044909/
  136 | Sarathiel                                      | `   83,482,276,819.31` | https://zkillboard.com/kill/136779042/
- 137 | Malice                                         | `   80,016,825,713.74` | https://zkillboard.com/kill/26777738/
- 138 | Chemosh                                        | `   78,633,427,952.19` | https://zkillboard.com/kill/79916322/
+ 137 | Chemosh                                        | `   82,232,036,190.57` | https://zkillboard.com/kill/140503836/
+ 138 | Malice                                         | `   80,016,825,713.74` | https://zkillboard.com/kill/26777738/
  139 | 'Horizon' Fortizar                             | `   76,600,403,209.70` | https://zkillboard.com/kill/72362136/
  140 | Vindicator                                     | `   75,625,937,495.61` | https://zkillboard.com/kill/104797031/
  141 | Merlin                                         | `   73,033,623,261.95` | https://zkillboard.com/kill/125596298/
