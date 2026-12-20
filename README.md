@@ -374,33 +374,33 @@ Rank | Destroyed                                      | ISK Value              |
  365 | Absolution                                     | `    3,264,452,594.38` | https://zkillboard.com/kill/69241134/
  366 | Cruor                                          | `    3,208,983,205.45` | https://zkillboard.com/kill/65781311/
  367 | Civilian Amarr Shuttle                         | `    3,180,014,180.67` | https://zkillboard.com/kill/71762961/
- 368 | Drekavac                                       | `    3,132,181,964.77` | https://zkillboard.com/kill/81934899/
- 369 | Pilgrim                                        | `    3,089,780,409.40` | https://zkillboard.com/kill/73629723/
- 370 | Guardian                                       | `    3,085,870,836.59` | https://zkillboard.com/kill/81585501/
- 371 | Wolf                                           | `    3,083,910,284.33` | https://zkillboard.com/kill/26808388/
- 372 | Orthrus                                        | `    3,083,190,567.21` | https://zkillboard.com/kill/45373134/
- 373 | Basilisk                                       | `    3,047,665,908.32` | https://zkillboard.com/kill/87496684/
- 374 | Goru's Shuttle                                 | `    3,018,877,216.08` | https://zkillboard.com/kill/58492970/
- 375 | Metamorphosis                                  | `    3,005,226,085.07` | https://zkillboard.com/kill/116869613/
- 376 | Scythe Fleet Issue                             | `    2,990,608,066.58` | https://zkillboard.com/kill/70873151/
- 377 | Outrider                                       | `    2,984,709,994.82` | https://zkillboard.com/kill/131356342/
- 378 | Caracal                                        | `    2,951,430,062.88` | https://zkillboard.com/kill/85729223/
- 379 | Scimitar                                       | `    2,947,209,802.62` | https://zkillboard.com/kill/78553585/
- 380 | Angel Control Tower                            | `    2,925,500,000.84` | https://zkillboard.com/kill/17207748/
- 381 | Boobook                                        | `    2,907,462,630.78` | https://zkillboard.com/kill/102412032/
- 382 | Cynabal                                        | `    2,863,692,533.46` | https://zkillboard.com/kill/25837022/
- 383 | Maelstrom Nefantar Edition                     | `    2,859,881,102.90` | https://zkillboard.com/kill/39745502/
- 384 | Augoror Navy Issue                             | `    2,819,217,570.24` | https://zkillboard.com/kill/74137830/
- 385 | Prophecy Navy Issue                            | `    2,776,980,912.73` | https://zkillboard.com/kill/104497411/
- 386 | Hyena                                          | `    2,720,095,675.32` | https://zkillboard.com/kill/2087757/
- 387 | Muninn                                         | `    2,670,903,123.37` | https://zkillboard.com/kill/78428654/
- 388 | Dark Blood Control Tower                       | `    2,649,999,999.98` | https://zkillboard.com/kill/1190543/
- 389 | Dominix                                        | `    2,577,296,194.15` | https://zkillboard.com/kill/11703651/
- 390 | Astarte                                        | `    2,572,373,355.78` | https://zkillboard.com/kill/56791702/
- 391 | Zealot                                         | `    2,567,612,687.87` | https://zkillboard.com/kill/70313322/
- 392 | Talos Navy Issue                               | `    2,550,016,307.05` | https://zkillboard.com/kill/139888788/
- 393 | Skiff                                          | `    2,541,592,022.85` | https://zkillboard.com/kill/77326759/
- 394 | Alligator                                      | `    2,528,888,064.84` | https://zkillboard.com/kill/137723873/
+ 368 | Alligator                                      | `    3,133,426,412.29` | https://zkillboard.com/kill/140534916/
+ 369 | Drekavac                                       | `    3,132,181,964.77` | https://zkillboard.com/kill/81934899/
+ 370 | Pilgrim                                        | `    3,089,780,409.40` | https://zkillboard.com/kill/73629723/
+ 371 | Guardian                                       | `    3,085,870,836.59` | https://zkillboard.com/kill/81585501/
+ 372 | Wolf                                           | `    3,083,910,284.33` | https://zkillboard.com/kill/26808388/
+ 373 | Orthrus                                        | `    3,083,190,567.21` | https://zkillboard.com/kill/45373134/
+ 374 | Basilisk                                       | `    3,047,665,908.32` | https://zkillboard.com/kill/87496684/
+ 375 | Goru's Shuttle                                 | `    3,018,877,216.08` | https://zkillboard.com/kill/58492970/
+ 376 | Metamorphosis                                  | `    3,005,226,085.07` | https://zkillboard.com/kill/116869613/
+ 377 | Scythe Fleet Issue                             | `    2,990,608,066.58` | https://zkillboard.com/kill/70873151/
+ 378 | Outrider                                       | `    2,984,709,994.82` | https://zkillboard.com/kill/131356342/
+ 379 | Caracal                                        | `    2,951,430,062.88` | https://zkillboard.com/kill/85729223/
+ 380 | Scimitar                                       | `    2,947,209,802.62` | https://zkillboard.com/kill/78553585/
+ 381 | Angel Control Tower                            | `    2,925,500,000.84` | https://zkillboard.com/kill/17207748/
+ 382 | Boobook                                        | `    2,907,462,630.78` | https://zkillboard.com/kill/102412032/
+ 383 | Cynabal                                        | `    2,863,692,533.46` | https://zkillboard.com/kill/25837022/
+ 384 | Maelstrom Nefantar Edition                     | `    2,859,881,102.90` | https://zkillboard.com/kill/39745502/
+ 385 | Augoror Navy Issue                             | `    2,819,217,570.24` | https://zkillboard.com/kill/74137830/
+ 386 | Prophecy Navy Issue                            | `    2,776,980,912.73` | https://zkillboard.com/kill/104497411/
+ 387 | Hyena                                          | `    2,720,095,675.32` | https://zkillboard.com/kill/2087757/
+ 388 | Muninn                                         | `    2,670,903,123.37` | https://zkillboard.com/kill/78428654/
+ 389 | Dark Blood Control Tower                       | `    2,649,999,999.98` | https://zkillboard.com/kill/1190543/
+ 390 | Dominix                                        | `    2,577,296,194.15` | https://zkillboard.com/kill/11703651/
+ 391 | Astarte                                        | `    2,572,373,355.78` | https://zkillboard.com/kill/56791702/
+ 392 | Zealot                                         | `    2,567,612,687.87` | https://zkillboard.com/kill/70313322/
+ 393 | Talos Navy Issue                               | `    2,550,016,307.05` | https://zkillboard.com/kill/139888788/
+ 394 | Skiff                                          | `    2,541,592,022.85` | https://zkillboard.com/kill/77326759/
  395 | Rokh                                           | `    2,510,575,353.84` | https://zkillboard.com/kill/25034298/
  396 | Tempest                                        | `    2,497,599,847.67` | https://zkillboard.com/kill/47267221/
  397 | Mercenary Den                                  | `    2,472,424,625.00` | https://zkillboard.com/kill/122618883/
