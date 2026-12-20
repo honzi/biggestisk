@@ -35,10 +35,10 @@ Rank | Destroyed                                      | ISK Value              |
   26 | Revenant                                       | `  330,142,198,295.24` | https://zkillboard.com/kill/129746511/
   27 | Nemesis                                        | `  288,153,808,217.66` | https://zkillboard.com/kill/17680488/
   28 | Tatara                                         | `  286,252,941,975.78` | https://zkillboard.com/kill/131164898/
-  29 | Avatar                                         | `  272,781,082,575.24` | https://zkillboard.com/kill/124986980/
-  30 | Obelisk                                        | `  268,572,588,113.31` | https://zkillboard.com/kill/7154867/
-  31 | Vendetta                                       | `  262,983,019,291.68` | https://zkillboard.com/kill/119272045/
-  32 | Herald                                         | `  257,749,757,483.34` | https://zkillboard.com/kill/140160915/
+  29 | Herald                                         | `  284,499,916,181.38` | https://zkillboard.com/kill/140629644/
+  30 | Avatar                                         | `  272,781,082,575.24` | https://zkillboard.com/kill/124986980/
+  31 | Obelisk                                        | `  268,572,588,113.31` | https://zkillboard.com/kill/7154867/
+  32 | Vendetta                                       | `  262,983,019,291.68` | https://zkillboard.com/kill/119272045/
   33 | Cobra                                          | `  256,903,121,003.06` | https://zkillboard.com/kill/126476166/
   34 | Tiamat                                         | `  251,423,229,580.38` | https://zkillboard.com/kill/124221316/
   35 | Leviathan                                      | `  250,624,191,515.58` | https://zkillboard.com/kill/93325296/
