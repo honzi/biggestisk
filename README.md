@@ -401,16 +401,16 @@ Rank | Destroyed                                      | ISK Value              |
  392 | Zealot                                         | `    2,567,612,687.87` | https://zkillboard.com/kill/70313322/
  393 | Talos Navy Issue                               | `    2,550,016,307.05` | https://zkillboard.com/kill/139888788/
  394 | Skiff                                          | `    2,541,592,022.85` | https://zkillboard.com/kill/77326759/
- 395 | Rokh                                           | `    2,510,575,353.84` | https://zkillboard.com/kill/25034298/
- 396 | Tempest                                        | `    2,497,599,847.67` | https://zkillboard.com/kill/47267221/
- 397 | Mercenary Den                                  | `    2,472,424,625.00` | https://zkillboard.com/kill/122618883/
- 398 | Megathron Quafe Edition                        | `    2,465,508,501.72` | https://zkillboard.com/kill/44406980/
- 399 | Sentinel                                       | `    2,392,191,822.64` | https://zkillboard.com/kill/7390967/
- 400 | Shadow Control Tower                           | `    2,365,000,000.00` | https://zkillboard.com/kill/278915/
- 401 | True Sansha Control Tower                      | `    2,348,935,214.30` | https://zkillboard.com/kill/41508008/
- 402 | Claymore                                       | `    2,319,925,099.05` | https://zkillboard.com/kill/73557800/
- 403 | Imperial Navy Slicer                           | `    2,298,649,863.34` | https://zkillboard.com/kill/108898753/
- 404 | Hawk                                           | `    2,266,702,165.10` | https://zkillboard.com/kill/2935339/
+ 395 | Hawk                                           | `    2,525,936,163.80` | https://zkillboard.com/kill/140586449/
+ 396 | Rokh                                           | `    2,510,575,353.84` | https://zkillboard.com/kill/25034298/
+ 397 | Tempest                                        | `    2,497,599,847.67` | https://zkillboard.com/kill/47267221/
+ 398 | Mercenary Den                                  | `    2,472,424,625.00` | https://zkillboard.com/kill/122618883/
+ 399 | Megathron Quafe Edition                        | `    2,465,508,501.72` | https://zkillboard.com/kill/44406980/
+ 400 | Sentinel                                       | `    2,392,191,822.64` | https://zkillboard.com/kill/7390967/
+ 401 | Shadow Control Tower                           | `    2,365,000,000.00` | https://zkillboard.com/kill/278915/
+ 402 | True Sansha Control Tower                      | `    2,348,935,214.30` | https://zkillboard.com/kill/41508008/
+ 403 | Claymore                                       | `    2,319,925,099.05` | https://zkillboard.com/kill/73557800/
+ 404 | Imperial Navy Slicer                           | `    2,298,649,863.34` | https://zkillboard.com/kill/108898753/
  405 | Raven                                          | `    2,260,995,534.50` | https://zkillboard.com/kill/53923777/
  406 | Devoter                                        | `    2,259,941,221.04` | https://zkillboard.com/kill/64714546/
  407 | Myrmidon                                       | `    2,259,894,303.30` | https://zkillboard.com/kill/24543488/
